@@ -35,6 +35,7 @@ const elements = {
   categoryInput: $("#categoryInput"),
   unsortedOption: $("#unsortedOption"),
   search: $("#searchInput"),
+  sort: $("#sortSelect"),
   posterSync: $("#posterSyncStatus"),
   total: $("#totalCount"),
   categoryCounts: {
@@ -294,6 +295,11 @@ function render() {
     emptyMessage("fa-solid fa-magnifying-glass", "לא מצאנו התאמות", "נסו חיפוש אחר או החליפו את מסנן הצפייה.");
     return;
   }
+  if (elements.sort.value === "title") {
+    filtered.sort((a, b) => a.title.localeCompare(b.title, "he", { sensitivity: "base", numeric: true }));
+  } else if (elements.sort.value === "rating") {
+    filtered.sort((a, b) => b.rating - a.rating || b.createdAt - a.createdAt);
+  }
   const fragment = document.createDocumentFragment();
   filtered.forEach((show) => fragment.append(createCard(show)));
   elements.grid.replaceChildren(fragment);
@@ -540,6 +546,7 @@ elements.search.addEventListener("input", (event) => {
   currentSearch = event.target.value.trim().toLocaleLowerCase("he");
   render();
 });
+elements.sort.addEventListener("change", render);
 
 document.querySelectorAll("[data-category]").forEach((button) => {
   button.addEventListener("click", () => {

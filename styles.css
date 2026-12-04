@@ -115,12 +115,17 @@ a { color: inherit; text-decoration: none; }
 .input-wrap select:invalid { color: #9291a9; }
 .input-wrap select option { color: #fff; background: #1b2033; }
 
-.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
 .search-box { display: flex; align-items: center; gap: 12px; color: #929ab0; background: rgba(20,23,37,.88); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 0 15px; width: min(410px, 100%); min-height: 47px; transition: border-color .2s, box-shadow .2s; }
 .search-box:focus-within { border-color: #a18aff; box-shadow: 0 0 0 3px rgba(161,138,255,.12); }
 .search-box input { width: 100%; background: transparent; color: var(--text); border: none; outline: none; font-size: 14px; }
 .search-box input::placeholder { color: #8790a9; }
 .filters { display: flex; align-items: center; gap: 5px; background: rgba(20,23,37,.88); padding: 5px; border: 1px solid rgba(255,255,255,.09); border-radius: 13px; }
+.sort-box { display: inline-flex; align-items: center; gap: 9px; min-height: 47px; padding: 0 12px; border: 1px solid rgba(255,255,255,.09); border-radius: 12px; background: rgba(20,23,37,.88); color: #aeb5cb; font-size: 12px; font-weight: 700; }
+.sort-box > i { color: #ad9aff; }
+.sort-box select { max-width: 148px; border: 0; outline: 0; background: transparent; color: #e8e4f7; font: inherit; cursor: pointer; }
+.sort-box select option { color: #fff; background: #1b2033; }
+.sort-box:focus-within { border-color: #a18aff; box-shadow: 0 0 0 3px rgba(161,138,255,.12); }
 .filter { color: #a3abc0; background: transparent; border: 0; padding: 9px 17px; font-size: 13px; border-radius: 9px; font-weight: 700; white-space: nowrap; }
 .filter:hover { color: white; }
 .filter.active { background: #39315f; color: #eee8ff; box-shadow: inset 0 0 0 1px rgba(162,140,255,.34); }
@@ -245,6 +250,8 @@ a { color: inherit; text-decoration: none; }
   .search-box { width: 100%; min-height: 47px; }
   .filters { display: flex; width: 100%; min-width: 0; max-width: none; justify-content: space-between; }
   .filter { flex: 1; min-width: 0; padding: 9px 7px; font-size: 12px; }
+  .sort-box { width: 100%; justify-content: space-between; min-height: 43px; }
+  .sort-box select { flex: 1; max-width: none; text-align: left; }
   .cards-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .card {
     display: grid;
