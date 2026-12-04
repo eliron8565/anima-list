@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=visual-refresh-3">
+  <link rel="stylesheet" href="./styles.css?v=gui-refresh-4">
   <script type="module" src="./app.js?v=name-profile-2"></script>
 </head>
 <body>
@@ -60,22 +60,24 @@
         </div>
         <span id="resultCount" class="result-count">0 כותרים</span>
       </div>
-      <div class="category-tabs" role="group" aria-label="סוגי תכנים">
-        <button type="button" class="category-tab active" data-category="all" aria-pressed="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> הכול <span id="allCategoryCount">0</span></button>
-        <button type="button" class="category-tab" data-category="anime" aria-pressed="false"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> אנימה <span id="animeCategoryCount">0</span></button>
-        <button type="button" class="category-tab" data-category="series" aria-pressed="false"><i class="fa-solid fa-tv" aria-hidden="true"></i> סדרות <span id="seriesCategoryCount">0</span></button>
-        <button type="button" class="category-tab" data-category="unsorted" aria-pressed="false"><i class="fa-solid fa-tags" aria-hidden="true"></i> לא סווגו <span id="unsortedCategoryCount">0</span></button>
-      </div>
-      <p id="posterSyncStatus" class="poster-sync-status" role="status" aria-live="polite" hidden><i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> מחפש פוסטרים לכותרות ישנות...</p>
-      <div class="toolbar">
-        <label class="search-box" for="searchInput">
-          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-          <input id="searchInput" type="search" placeholder="חיפוש אנימה או סדרה..." autocomplete="off">
-        </label>
-        <div class="filters" role="group" aria-label="סינון לפי מצב הצפייה האישי שלי">
-          <button type="button" class="filter active" data-filter="all" aria-pressed="true">הכול</button>
-          <button type="button" class="filter" data-filter="unwatched" aria-pressed="false">לא צפיתי</button>
-          <button type="button" class="filter" data-filter="watched" aria-pressed="false">צפיתי</button>
+      <div class="browse-panel">
+        <div class="category-tabs" role="group" aria-label="סוגי תכנים">
+          <button type="button" class="category-tab active" data-category="all" aria-pressed="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> הכול <span id="allCategoryCount">0</span></button>
+          <button type="button" class="category-tab" data-category="anime" aria-pressed="false"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> אנימה <span id="animeCategoryCount">0</span></button>
+          <button type="button" class="category-tab" data-category="series" aria-pressed="false"><i class="fa-solid fa-tv" aria-hidden="true"></i> סדרות <span id="seriesCategoryCount">0</span></button>
+          <button type="button" class="category-tab" data-category="unsorted" aria-pressed="false"><i class="fa-solid fa-tags" aria-hidden="true"></i> לא סווגו <span id="unsortedCategoryCount">0</span></button>
+        </div>
+        <p id="posterSyncStatus" class="poster-sync-status" role="status" aria-live="polite" hidden><i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> מחפש פוסטרים לכותרות ישנות...</p>
+        <div class="toolbar">
+          <label class="search-box" for="searchInput">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="searchInput" type="search" placeholder="חיפוש אנימה או סדרה..." autocomplete="off">
+          </label>
+          <div class="filters" role="group" aria-label="סינון לפי מצב הצפייה האישי שלי">
+            <button type="button" class="filter active" data-filter="all" aria-pressed="true">הכול</button>
+            <button type="button" class="filter" data-filter="unwatched" aria-pressed="false">לא צפיתי</button>
+            <button type="button" class="filter" data-filter="watched" aria-pressed="false">צפיתי</button>
+          </div>
         </div>
       </div>
       <div id="cardsGrid" class="cards-grid" aria-live="polite">
